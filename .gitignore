@@ -4,6 +4,5 @@ __pycache__/
 .env
 .venv/
 .ipynb_checkpoints/
-data/
 models/*.h5
 models/*.keras
