@@ -4,60 +4,40 @@
 A deep learning project to classify handwritten digits using the MNIST dataset.
 
 ## Project Structure
-## Model
 
-- Framework: TensorFlow / Keras
-- Dataset: MNIST (70,000 images, 10 classes)
-- Accuracy: ~99% on test set
-
-## Setup
-
-```bash
-pip install -r requirements.txt
-```
-
-## Usage
-
-Run the notebook in `notebooks/` to train and evaluate the model.
-
-## Author
-
-Chenshuyu — AI Student, Xiamen University Malaysia Campus
-=======
-# MNIST Digit Classification
-A deep learning project to classify handwritten digits using the MNIST dataset.
+```text
 mnist-digit-classification/
-
 ├── data/           # Dataset files
-
 ├── notebooks/      # Jupyter notebooks for exploration
-
 ├── src/            # Training and utility scripts
-
 ├── models/         # Saved model files
-
 ├── results/        # Evaluation results and plots
-
 ├── requirements.txt
-
 └── README.md
-## Model
-
-- Framework: TensorFlow / Keras
-- Dataset: MNIST (70,000 images, 10 classes)
-- Accuracy: ~99% on test set
-
+Model
+Framework: TensorFlow / Keras
+Dataset: MNIST
+Task: Handwritten digit classification, 10 classes
+Model type: Convolutional Neural Network (CNN)
+Test accuracy: 0.9880
 ## Setup
-
 ```bash
 pip install -r requirements.txt
 ```
 
 ## Usage
 
-Run the notebook in `notebooks/` to train and evaluate the model.
-
+Run the training script:
+```bash
+python src/train.py
+```
+Or open the notebook:
+notebooks/mnist_digit_classification.ipynb
+## What I Learned
+How to build a basic CNN for image classification
+How to normalize image data before training
+How to train and evaluate a TensorFlow/Keras model
+How to organize an AI project for GitHub
 ## Author
 
-Chenshuyu — AIT Student, Xiamen University Malaysia                                        
->>>>>>> e9c5b8dd1e2e091d29d1f7ccb19bc49a5ca92030
+Chenshuyu — AI Student, Xiamen University Malaysia
