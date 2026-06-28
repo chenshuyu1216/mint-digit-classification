@@ -33,4 +33,4 @@ Run the notebook in `notebooks/` to train and evaluate the model.
 
 ## Author
 
-Chenshuyu — AI Student, Xiamen University Malaysia Campus                                        
+Chenshuyu — AIT Student, Xiamen University Malaysia                                        
