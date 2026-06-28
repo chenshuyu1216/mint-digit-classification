@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MNIST Digit Classification
 
 A deep learning project to classify handwritten digits using the MNIST dataset.
